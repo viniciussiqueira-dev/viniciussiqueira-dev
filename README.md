@@ -1,24 +1,23 @@
-## Olá, meu nome é Vinicius Siqueira, sou estudante de engenharia de software e desenvolvedor front-end 🖖
-| <a href="https://github.com/viniciussiqueira-dev/github-readme-stats"><img align="center" height="160em" src="https://github-readme-stats.vercel.app/api?username=viniciussiqueira-dev&show_icons=true&include_all_commits=true&theme=react&hide_border=true" alt="Vinicius github stats" /></a> | <a href="https://github.com/viniciussiqueira-dev/github-readme-stats"><img height="160em" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciussiqueira-dev&layout=compact&theme=react&hide_border=true" /></a> |
-| ------------- | ------------- |
-<div style="display: inline_block"><br>
-  <img align="center" alt="Vini-JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Vini-TS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Vini-HT" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Vini-CS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Vini-ND" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />        
-  <img align="center" alt="Vini-RT" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Vini-AZ" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original-wordmark.svg" />       
-          
-</div>
-  
-  ##
- 
-<div> 
-  <a href="https://www.instagram.com/viniciuusiqueira/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:viniciussiqueira.dev@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/viniciusiqueira/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/viniciussiqueira-dev/viniciussiqueira-dev/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+# Hi, I'm José Vinícius
+
+**Security Engineer · Cyber Defense (SOC/SIEM/EDR) · IAM & Agentic AI Security**  
+São Paulo, Brazil · Verified member of the **Anthropic Cyber Verification Program (CVP – Defense Access)** · B.S. in Software Engineering (Jul 2026)
+
+I spend my days defending high-availability Data Center infrastructure and multitenant MSSP SOC environments — and my nights building deterministic security controls for autonomous AI agents.
+
+### What I Build
+- **Agentic AI Security & MCP Guardrails** — fail-closed tool firewalls, cryptographic Human-in-the-Loop (HITL) approvals, prompt-injection & DLP scanning, adversarial eval harnesses (`OWASP LLM Top 10` · `MITRE ATLAS`).
+- **Cyber Defense & Detection Engineering** — `IBM QRadar (AQL)`, `CrowdStrike Falcon (EDR)`, DFIR, rule tuning across 580+ correlation rules, `MITRE ATT&CK`.
+- **Infrastructure, IAM & Automation** — `Python`, `PowerShell`, Active Directory / Entra ID, Google Workspace (`GAM7`), `Fortigate`, `WireGuard/Tailscale`, `HMAC-SHA256` fail-closed telemetry.
+
+### Featured Project
+- **[agent-guard-mcp](https://github.com/viniciussiqueira-dev/agent-guard-mcp)** — Zero-trust, zero-dependency MCP tool firewall in Python 3.12 with HMAC-SHA256 anti-replay HITL tokens, prompt-injection/SSRF/path-traversal/DLP scanners, SHA-256 hash-chained audit logs (SIEM `CEF:0` export), and a reproducible 20-case adversarial benchmark.
+
+### Background
+- 4+ years across Critical Infrastructure/IAM, NOC/Perimeter Security, and Multitenant SOC (Finance, Retail, Data Center)
+- B.S. Software Engineering (Jul 2026) · Postgraduate Specialization in AI Engineering (In Progress)
+- Languages: Portuguese (Native) · English (Working/Technical) · Spanish (Working)
+
+### Connect
+- LinkedIn: [linkedin.com/in/jose-vinicius-360b84163](https://www.linkedin.com/in/jose-vinicius-360b84163)
+- Email: viniciuscfal155@gmail.com
